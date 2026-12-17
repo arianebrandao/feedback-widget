@@ -8,7 +8,7 @@ Esse é um widget que pode ser usado em qualquer app para coletar feedback (de b
 
 ## App online para testar
 
-App online: [feedback-widget-arianebrandao.vercel.app](https://feedback-widget-arianebrandao.vercel.app/). Front-end hospedado na [Vercel](https://vercel.com/), back-end hospedado no [Render](https://render.com) e banco de dados hospedado no [Supabase](https://supabase.com/).
+App online: [feedback-widget-arianebrandao.vercel.app](https://feedback-widget-arianebrandao.vercel.app/). Front-end hospedado na [Vercel](https://vercel.com/), back-end hospedado no [Render](https://render.com) e banco de dados hospedado no [Neon](https://neon.com/).
 
 ## Layout
 
@@ -44,7 +44,7 @@ Esse projeto foi desenvolvido com as seguintes tecnologias no frontend:
 - Clone o repositório
 - Para iniciar o server, entre na pasta `cd server`
 - Coloque seus dados do Mailtrap em `.env.example` e renomeie para `.env`
-- Configure os arquivos `server/prisma/schema.prisma` e `server/prisma/migrations/migration_lock.toml` para usar o provider `sqlite`
+- Configure os arquivos `server/prisma/schema.prisma` e `server/prisma/migrations/migration_lock.toml` para usar o provider `sqlite` (em produção o banco é o [Neon](https://neon.com/), acessado pelas variáveis `DATABASE_URL` — conexão agrupada, usada pelo app — e `DIRECT_URL` — conexão direta, usada nas migrations; ver `server/.env.example`)
 - Instale as dependências com `npm install`
 - Crie as tabelas do banco de dados com `npx prisma migrate deploy`
 - Inicie o servidor com `npm run dev` (deve rodar em [`localhost:3333`](http://localhost:3333))
